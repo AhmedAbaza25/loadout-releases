@@ -1,15 +1,18 @@
-# Loadout 0.3.3
+# Loadout 0.3.4
 
 All your PC games in one library.
 
 **[Download for Windows](https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe)**
 
-- Signing in to a store is faster and says what it is doing, game by game
-- A ring in the header shows everything Loadout is building, and how far it is
-- Search finds games that no store sells any more, with their picture, year and critics
-- Series are in the right order, and finishing one gives XP
-- A new sidebar in Library: ready-made groups and every collection behind one button
-- More places are searched for saves, and play time is read from the saves that keep it
-- Fixed: the widget preview, the Time played list on wide screens, and calmer motion for stones and the wishlist
+- Local games find their achievements and play time in more places: their saves, achievement files, and what Windows itself counted
+- One library: a game you played before stands beside the rest, and Connect a folder makes it playable again
+- Every cover is bright. A small mark says if a game needs installing, has a setup ready, or waits for its drive
+- What to play today by mood, by the time you have, or by price, from your library or from the stores
+- Your story on Profile, and Fill in your past, year by year
+- Every setup opens its own setup file, found for you
+- Prices of Epic, GOG and other stores without a key, side by side on a game's page
+- Covers and pictures for old games, and a new cover for a game that has none. Settings, Your data lists what is still missing
+- One clear back button, smaller covers, and the graph on Profile explains itself
+- Fixed: search for games that Steam does not sell
 
-SHA-256 of `Loadout-setup.exe`: `67b40791e574cbe897a4cd821796440cb15eb9843b5be49ae0918546377983d4`
+SHA-256 of `Loadout-setup.exe`: `9da7c21826962201b789d2ace0fe9ddc59f4ac4f9d65341ed67358f652859ca8`
