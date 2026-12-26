@@ -1,21 +1,19 @@
 {
- "version": "0.3.4",
+ "version": "0.3.5",
  "date": "2026-12-26",
  "notes": [
-  "Local games find their achievements and play time in more places: their saves, achievement files, and what Windows itself counted",
-  "One library: a game you played before stands beside the rest, and Connect a folder makes it playable again",
-  "Every cover is bright. A small mark says if a game needs installing, has a setup ready, or waits for its drive",
-  "What to play today by mood, by the time you have, or by price, from your library or from the stores",
-  "Your story on Profile, and Fill in your past, year by year",
-  "Every setup opens its own setup file, found for you",
-  "Prices of Epic, GOG and other stores without a key, side by side on a game's page",
-  "Covers and pictures for old games, and a new cover for a game that has none. Settings, Your data lists what is still missing",
-  "One clear back button, smaller covers, and the graph on Profile explains itself",
-  "Fixed: search for games that Steam does not sell"
+  "Settings are in groups with a list on the side, and a search finds any option",
+  "First run: the launchers on your PC are already chosen, and the choices people look for later are asked once",
+  "A short tour shows every part of Loadout. Open it again from Settings, Updates and help",
+  "Widget: five ready looks, the game's art behind it, corners and spacing, today's suggestion, your hours of the day, achievements, and nine places to snap to",
+  "Widget: show your last games, this month's loadout, a collection or your own pick",
+  "Profile has three parts: your story, stones, and your taste",
+  "Save backups have a page of their own, with every game and its last copy",
+  "After an update, one line says so and leads to what is new"
  ],
  "windows": {
   "url": "https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe",
-  "signature": "untrusted comment: Loadout\nRUQR8ujbxW1Pq1xhoLlq08fUwGbY8K8ri9bQfhplg/QFKy4FggJSVy8Vn83ZMFiUxJzLE5YMpTZgkibs8K9JyraRizVdFr082Q0=\ntrusted comment: version:0.3.4\nU/KY63DftLACuc/btsiwj80KMu4rlG2R7lR12StkKTrsqhxKs86GOkYJ5MMoY3BIsVnLWtZeyzWZ1J+4QImuDQ==\n",
-  "sum": "9da7c21826962201b789d2ace0fe9ddc59f4ac4f9d65341ed67358f652859ca8"
+  "signature": "untrusted comment: Loadout\nRUQR8ujbxW1Pq6mDaFAVApklJoF9lEUDgYfPFu3vqWexpLfb+QMRgdWWvgVDwW8DG5aqa4GTsLbCpXHqLXDa7sgXpWcaKoPqqgw=\ntrusted comment: version:0.3.5\nQBDWedSuQ4nhg7dGRwbhiOzsz2OYUqBSLYiZ+ePP+1jEBtOJg8tEoKv2F++85ISJUXxorndcO81f6yxF3En7DA==\n",
+  "sum": "b1f49cd63c8172ac4369bbfae1cdfaf186bedcfcad3f45b42435ed014d5cfdce"
  }
 }

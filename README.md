@@ -1,18 +1,16 @@
-# Loadout 0.3.4
+# Loadout 0.3.5
 
 All your PC games in one library.
 
 **[Download for Windows](https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe)**
 
-- Local games find their achievements and play time in more places: their saves, achievement files, and what Windows itself counted
-- One library: a game you played before stands beside the rest, and Connect a folder makes it playable again
-- Every cover is bright. A small mark says if a game needs installing, has a setup ready, or waits for its drive
-- What to play today by mood, by the time you have, or by price, from your library or from the stores
-- Your story on Profile, and Fill in your past, year by year
-- Every setup opens its own setup file, found for you
-- Prices of Epic, GOG and other stores without a key, side by side on a game's page
-- Covers and pictures for old games, and a new cover for a game that has none. Settings, Your data lists what is still missing
-- One clear back button, smaller covers, and the graph on Profile explains itself
-- Fixed: search for games that Steam does not sell
+- Settings are in groups with a list on the side, and a search finds any option
+- First run: the launchers on your PC are already chosen, and the choices people look for later are asked once
+- A short tour shows every part of Loadout. Open it again from Settings, Updates and help
+- Widget: five ready looks, the game's art behind it, corners and spacing, today's suggestion, your hours of the day, achievements, and nine places to snap to
+- Widget: show your last games, this month's loadout, a collection or your own pick
+- Profile has three parts: your story, stones, and your taste
+- Save backups have a page of their own, with every game and its last copy
+- After an update, one line says so and leads to what is new
 
-SHA-256 of `Loadout-setup.exe`: `9da7c21826962201b789d2ace0fe9ddc59f4ac4f9d65341ed67358f652859ca8`
+SHA-256 of `Loadout-setup.exe`: `b1f49cd63c8172ac4369bbfae1cdfaf186bedcfcad3f45b42435ed014d5cfdce`
