@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe"><img src="img/download.svg" height="56" alt="Download for Windows"></a></p>
 
-<p align="center"><sub>Version 0.3.10 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
+<p align="center"><sub>Version 0.3.11 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
 
 <p align="center">
 <img src="img/lib.webp" width="49%" alt="Every launcher, one library: covers from all your launchers side by side">
@@ -15,12 +15,12 @@
 <img src="img/desk.webp" width="49%" alt="Your games on the desktop: a widget with a row of covers and the time of the open game">
 </p>
 
-## New in 0.3.10
+## New in 0.3.11
 
-- The Xbox sign-in closes by itself once you are in, and says why when it cannot
-- The widget on your desktop holds up to 20 games, and says so when a collection is empty
-- Fill an empty collection from its own page or from the widget's settings
-- The end of your year in games has clear buttons to save, copy and close
+- Sign in to Epic, GOG and Xbox in your own browser, where your passwords are
+- Epic achievements are read much faster, without opening its store
+- GOG and EA open straight on their sign-in form
+- When Steam refuses your PC for a while, Loadout says so, stops asking and slows down
 
 ## And also
 
@@ -63,7 +63,7 @@ Get-FileHash .\Loadout-setup.exe
 ```
 
 ```text
-f18854c0bad12d47795b428bd20252fcff22b74219db0fb56ed241502a828749
+6216212e3196a360588df3f1838620de8318cf6456bd1b3193da7c11946565a9
 ```
 
 Something missing or wrong? In Loadout, open **Settings, Your data, Save a report**. Read the file first, then send it to whoever gave you Loadout.

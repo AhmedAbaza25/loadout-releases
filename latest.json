@@ -1,15 +1,15 @@
 {
- "version": "0.3.10",
+ "version": "0.3.11",
  "date": "2026-12-26",
  "notes": [
-  "The Xbox sign-in closes by itself once you are in, and says why when it cannot",
-  "The widget on your desktop holds up to 20 games, and says so when a collection is empty",
-  "Fill an empty collection from its own page or from the widget's settings",
-  "The end of your year in games has clear buttons to save, copy and close"
+  "Sign in to Epic, GOG and Xbox in your own browser, where your passwords are",
+  "Epic achievements are read much faster, without opening its store",
+  "GOG and EA open straight on their sign-in form",
+  "When Steam refuses your PC for a while, Loadout says so, stops asking and slows down"
  ],
  "windows": {
   "url": "https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe",
-  "signature": "untrusted comment: Loadout\nRUSg7OO4jARVwesXgktD3Goq3awL6djXK5vJ7B6EvGQnWkTGS4HM/sdX65kw2boUXKqE+MJObGerFGc5ZhJ5YtWcUkv7J9yVJgo=\ntrusted comment: version:0.3.10\njss/xbVgxlFF4QkbzdfNPhl0sdpQvz2jIU11CwjW3/EkKO2NNwIJ5I6JAD51D8Sdtj5Tz/y5/6nU7nE0V2RFDA==\n",
-  "sum": "f18854c0bad12d47795b428bd20252fcff22b74219db0fb56ed241502a828749"
+  "signature": "untrusted comment: Loadout\nRUSg7OO4jARVwfOlYwZbcSXlxdcyeMs4W1nyeoi1NbfwBncGuuzX4Ul3Db1uoA9zoZf/LZkW/+cw7qzQxplqUY2Q/VJH82n7kAo=\ntrusted comment: version:0.3.11\n9JOrt6J4ptu3LVbQhU3jCcNfcyU7JkmljsRGRFWEuVULINu/2j5XsP76L6EXqy7UF+OHPV4PcNyuGlHy1bbOBw==\n",
+  "sum": "6216212e3196a360588df3f1838620de8318cf6456bd1b3193da7c11946565a9"
  }
 }
