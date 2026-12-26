@@ -1,4 +1,4 @@
-# Loadout 0.3.7
+# Loadout 0.3.8
 
 All your PC games in one library: Steam, Epic, Xbox, GOG, Ubisoft Connect, EA, and the games in your own folders. With your hours, your achievements, the prices of every store, and a year in games.
 
@@ -14,11 +14,9 @@ All your PC games in one library: Steam, Epic, Xbox, GOG, Ubisoft Connect, EA, a
 
 If something is missing or wrong: Settings, Your data, Save a report. Read the file first, then send it to whoever gave you Loadout.
 
-## New in 0.3.7
+## New in 0.3.8
 
-- Profile opens on your years: the ones you filled in show their games, and the empty ones show a game from that time to remind you
-- Your story is one card on Profile, with the whole story on a page of its own
-- Fill in your past moves through the years with the covers of what you played
-- The top bar no longer overlaps in a narrow window
+- The picture of your year has more room, and its games fill it to the edge
+- Loadout moves to a new key for checking its updates. Install this version to keep getting them
 
-SHA-256 of `Loadout-setup.exe`: `c8bae94cdf082147b8985c2922beba9ccedee1a27b158f2827c2edb14e471229`
+SHA-256 of `Loadout-setup.exe`: `553ffe9d8c9b5bae5e64da625bb095cd5e623bf4eaff7fd7eff50d3f934c27f7`

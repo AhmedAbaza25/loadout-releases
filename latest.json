@@ -1,15 +1,13 @@
 {
- "version": "0.3.7",
+ "version": "0.3.8",
  "date": "2026-12-26",
  "notes": [
-  "Profile opens on your years: the ones you filled in show their games, and the empty ones show a game from that time to remind you",
-  "Your story is one card on Profile, with the whole story on a page of its own",
-  "Fill in your past moves through the years with the covers of what you played",
-  "The top bar no longer overlaps in a narrow window"
+  "The picture of your year has more room, and its games fill it to the edge",
+  "Loadout moves to a new key for checking its updates. Install this version to keep getting them"
  ],
  "windows": {
   "url": "https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe",
-  "signature": "untrusted comment: Loadout\nRUQR8ujbxW1Pq8zTsvMI0xiCdneR7G3PJmsWZ3L1+97I6gYrMPfOEMellURqbj3oivITBZfTvyOrs5DRHfOVaAkIICR3UiE5Kw8=\ntrusted comment: version:0.3.7\ntW8AUNLAKUJ8vVgou26UDxz4E/MdBw5ymL/6uHETx5JY/ntxynE/TSq0CIJZ08KSZeCJ69IwmZC8COzbWlKOCw==\n",
-  "sum": "c8bae94cdf082147b8985c2922beba9ccedee1a27b158f2827c2edb14e471229"
+  "signature": "untrusted comment: Loadout\nRUQR8ujbxW1Pq23OidUo0fRRSs2XaHU6RWHMTqhXKFaJE5aXO6TnKksOqvt/WPPotX/0WlewO4CDh+36CcWWCB0WUw8f6dqLNA4=\ntrusted comment: version:0.3.8\n1ak8HKXHxanSTgym560qq8qwZ26qB05J2xtYAOeUMf2IihdOyW6IewWqTWP0TmoScEveHAJNJpNBRmy9850EDw==\n",
+  "sum": "553ffe9d8c9b5bae5e64da625bb095cd5e623bf4eaff7fd7eff50d3f934c27f7"
  }
 }
