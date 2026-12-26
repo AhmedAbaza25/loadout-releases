@@ -1,18 +1,24 @@
-# Loadout 0.3.6
+# Loadout 0.3.7
 
-All your PC games in one library.
+All your PC games in one library: Steam, Epic, Xbox, GOG, Ubisoft Connect, EA, and the games in your own folders. With your hours, your achievements, the prices of every store, and a year in games.
 
 **[Download for Windows](https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe)**
 
-- Xbox: sign in once, and your achievements and hours are read from your account
-- Games you played on Xbox or Game Pass and removed come back, with when and how long you played them
-- Keep playing on Home has arrows, and goes round slowly
-- Saves that belong to Steam, Xbox or another launcher are left alone, and a game that was added twice that way becomes one
-- Get unstuck: what players answered about your game, inside its Tips page, with the spoilers covered
-- How far players get, by achievements, and what most of them have that you do not
-- Play your year: a new year in games in the logo's own style, with questions to answer and a card you make yourself
-- The widget's page keeps a small preview in view while you change it, with four parts, other wallpapers to try, and your own looks to save
-- Appearance shows the whole app in small while you change it
-- Guides open in a window of Loadout
+## Before you install
 
-SHA-256 of `Loadout-setup.exe`: `be25ec24b24600c852a9f6a2c4bb1f3b4a7c3d52d0fba7e7287a054915663fb6`
+- It is a beta. It needs Windows 10 or 11, and installs for your account only.
+- The installer is not signed yet, so Windows may not know who made it. Compare the SHA-256 at the end of this page with the file you have.
+- Your library, hours and settings stay on your PC. Loadout has no account and no server of its own. It asks the stores and a few public sites about your games by name.
+- Nothing changes in a store until you press something, such as a heart in the wishlist.
+- It updates in place, and Settings, Updates turns that off.
+
+If something is missing or wrong: Settings, Your data, Save a report. Read the file first, then send it to whoever gave you Loadout.
+
+## New in 0.3.7
+
+- Profile opens on your years: the ones you filled in show their games, and the empty ones show a game from that time to remind you
+- Your story is one card on Profile, with the whole story on a page of its own
+- Fill in your past moves through the years with the covers of what you played
+- The top bar no longer overlaps in a narrow window
+
+SHA-256 of `Loadout-setup.exe`: `c8bae94cdf082147b8985c2922beba9ccedee1a27b158f2827c2edb14e471229`

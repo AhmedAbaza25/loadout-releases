@@ -1,21 +1,15 @@
 {
- "version": "0.3.6",
+ "version": "0.3.7",
  "date": "2026-12-26",
  "notes": [
-  "Xbox: sign in once, and your achievements and hours are read from your account",
-  "Games you played on Xbox or Game Pass and removed come back, with when and how long you played them",
-  "Keep playing on Home has arrows, and goes round slowly",
-  "Saves that belong to Steam, Xbox or another launcher are left alone, and a game that was added twice that way becomes one",
-  "Get unstuck: what players answered about your game, inside its Tips page, with the spoilers covered",
-  "How far players get, by achievements, and what most of them have that you do not",
-  "Play your year: a new year in games in the logo's own style, with questions to answer and a card you make yourself",
-  "The widget's page keeps a small preview in view while you change it, with four parts, other wallpapers to try, and your own looks to save",
-  "Appearance shows the whole app in small while you change it",
-  "Guides open in a window of Loadout"
+  "Profile opens on your years: the ones you filled in show their games, and the empty ones show a game from that time to remind you",
+  "Your story is one card on Profile, with the whole story on a page of its own",
+  "Fill in your past moves through the years with the covers of what you played",
+  "The top bar no longer overlaps in a narrow window"
  ],
  "windows": {
   "url": "https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe",
-  "signature": "untrusted comment: Loadout\nRUQR8ujbxW1Pq7iJgusuZuWyMzUzvByZY+6taRBzsRh3zonK91RgyIjUqqWgTeTzS6K4Es9r7r1YjrNfiXsiIaE9B/8dv5mgqAM=\ntrusted comment: version:0.3.6\nTmoG59FqEcqkQkc5XmyFtUcoJ2tC9QUimSS181wuln7C2nF2/mzTJ+eW/HHcFK54Gye/pBsOI1a6i5i1C2/mAA==\n",
-  "sum": "be25ec24b24600c852a9f6a2c4bb1f3b4a7c3d52d0fba7e7287a054915663fb6"
+  "signature": "untrusted comment: Loadout\nRUQR8ujbxW1Pq8zTsvMI0xiCdneR7G3PJmsWZ3L1+97I6gYrMPfOEMellURqbj3oivITBZfTvyOrs5DRHfOVaAkIICR3UiE5Kw8=\ntrusted comment: version:0.3.7\ntW8AUNLAKUJ8vVgou26UDxz4E/MdBw5ymL/6uHETx5JY/ntxynE/TSq0CIJZ08KSZeCJ69IwmZC8COzbWlKOCw==\n",
+  "sum": "c8bae94cdf082147b8985c2922beba9ccedee1a27b158f2827c2edb14e471229"
  }
 }
