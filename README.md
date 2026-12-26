@@ -65,3 +65,5 @@ Get-FileHash .\Loadout-setup.exe
 ```
 
 Something missing or wrong? In Loadout, open **Settings, Your data, Save a report**. Read the file first, then send it to whoever gave you Loadout.
+
+<sub>The covers in the pictures belong to the games' publishers. Loadout is not made or approved by them, or by any of the stores.</sub>
