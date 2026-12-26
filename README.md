@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe"><img src="img/download.svg" height="56" alt="Download for Windows"></a></p>
 
-<p align="center"><sub>Version 0.3.13 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
+<p align="center"><sub>Version 0.3.14 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
 
 <p align="center">
 <img src="img/lib.webp" width="49%" alt="Every launcher, one library: covers from all your launchers side by side">
@@ -15,17 +15,11 @@
 <img src="img/desk.webp" width="49%" alt="Your games on the desktop: a widget with a row of covers and the time of the open game">
 </p>
 
-## New in 0.3.13
+## New in 0.3.14
 
-- Sign in to Steam, Epic, GOG, Xbox, EA and Ubisoft in a window that opens here and closes when you are in. There is no code to copy any more
-- The first setup asks once if you want the rest of your games from your launchers, and opens with a new look
-- What to play today follows your mood, a genre and the time you have, from how players describe each game, and says why it picked it
-- Tell Loadout not to suggest a game again, from Home or from the game's page
-- The library stands on shelves: Playing now, Ready to play, Not installed, Legacy games and more. Close the ones you do not need
-- Games from 2005 and before are Legacy games. Change the year in Settings, or change one game on its page
-- Games you played before has its own place in Library, and says what adding them gives you
-- Series start as soon as your games are in, and show that they are being collected
-- Clearer icons, and many small fixes in Settings, Library and Home
+- Coming from Playnite? Add games brings your hours, sessions, achievements, ratings, notes and collections. You see what would come in first, and nothing you wrote in Loadout changes
+- Your year in games ends in one card with everything on it: your hours, the games you played most, what you finished and your months. The separate cards are still there
+- What to play today is calmer: moods are icons in one row, and the time you have is a menu
 
 ## And also
 
@@ -68,7 +62,7 @@ Get-FileHash .\Loadout-setup.exe
 ```
 
 ```text
-c480f9186ba26061e40648c97277446a79bb724bcd1a975b133fdc74924362ca
+79b28606184d8b4f9e481f2c36a5aad2ecb14d5a423cd10e3d538e29e98046c8
 ```
 
 Something missing or wrong? In Loadout, open **Settings, Your data, Save a report**. Read the file first, then send it to whoever gave you Loadout.

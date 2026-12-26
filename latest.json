@@ -1,20 +1,14 @@
 {
- "version": "0.3.13",
+ "version": "0.3.14",
  "date": "2026-12-26",
  "notes": [
-  "Sign in to Steam, Epic, GOG, Xbox, EA and Ubisoft in a window that opens here and closes when you are in. There is no code to copy any more",
-  "The first setup asks once if you want the rest of your games from your launchers, and opens with a new look",
-  "What to play today follows your mood, a genre and the time you have, from how players describe each game, and says why it picked it",
-  "Tell Loadout not to suggest a game again, from Home or from the game's page",
-  "The library stands on shelves: Playing now, Ready to play, Not installed, Legacy games and more. Close the ones you do not need",
-  "Games from 2005 and before are Legacy games. Change the year in Settings, or change one game on its page",
-  "Games you played before has its own place in Library, and says what adding them gives you",
-  "Series start as soon as your games are in, and show that they are being collected",
-  "Clearer icons, and many small fixes in Settings, Library and Home"
+  "Coming from Playnite? Add games brings your hours, sessions, achievements, ratings, notes and collections. You see what would come in first, and nothing you wrote in Loadout changes",
+  "Your year in games ends in one card with everything on it: your hours, the games you played most, what you finished and your months. The separate cards are still there",
+  "What to play today is calmer: moods are icons in one row, and the time you have is a menu"
  ],
  "windows": {
   "url": "https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe",
-  "signature": "untrusted comment: Loadout\nRUSg7OO4jARVwUA/lJ7z+DxLOHT4j8KKujWLNs0Guy2mpt103uMNYTyWn38oE0ZfkE60tYtKrqekWuKo6lPTk0EShzyB6kWW0Q8=\ntrusted comment: version:0.3.13\nsLf0lwiPz+Hl7C4Y5s/684vuWs3lxDD/nYyb1X4n01eAZyb6lTKXO4KQnXm6Kfse3z1e3tCcgR4izX33acV0BQ==\n",
-  "sum": "c480f9186ba26061e40648c97277446a79bb724bcd1a975b133fdc74924362ca"
+  "signature": "untrusted comment: Loadout\nRUSg7OO4jARVwVE0aLm+MTcLa2SUbNRP5BrngLOJ6re+I0qDsUDYuu4l3EvtZr0mjF7nEpmJn04zbbSZfSlkPrMLxpWjXAywEA4=\ntrusted comment: version:0.3.14\nI3ILpOZo3Os3Q5gV8huUh1ui2J23pY56JxZw9ceRf503ewHoFuEk5zvCapdRKydh+TqHRbYOtJhlOdt9Pfb7DQ==\n",
+  "sum": "79b28606184d8b4f9e481f2c36a5aad2ecb14d5a423cd10e3d538e29e98046c8"
  }
 }
