@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe"><img src="img/download.svg" height="56" alt="Download for Windows"></a></p>
 
-<p align="center"><sub>Version 0.3.11 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
+<p align="center"><sub>Version 0.3.12 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
 
 <p align="center">
 <img src="img/lib.webp" width="49%" alt="Every launcher, one library: covers from all your launchers side by side">
@@ -15,12 +15,17 @@
 <img src="img/desk.webp" width="49%" alt="Your games on the desktop: a widget with a row of covers and the time of the open game">
 </p>
 
-## New in 0.3.11
+## New in 0.3.12
 
-- Sign in to Epic, GOG and Xbox in your own browser, where your passwords are
-- Epic achievements are read much faster, without opening its store
-- GOG and EA open straight on their sign-in form
-- When Steam refuses your PC for a while, Loadout says so, stops asking and slows down
+- Can I run it? now stands beside the price on every store page, for games of Epic, Xbox and GOG too
+- Try another PC: pick parts or one of your screens, keep the PCs you compare with, and see what DLSS and ray tracing would do
+- A game that is too heavy says which change would make it run, or which part it needs
+- Battle.net games are read from the launcher's own list, and start through it
+- A Steam game shows as installed only when its files are really there
+- A refunded Steam game is no longer offered for install, once you are signed in to Steam
+- The first setup asks what you have: a folder of games, one game, or none
+- Your year in games opens with a smoother ring, has a new Burst pattern, and can carry your name
+- Finished games carry a check, games at 100% carry a cup, and stones you have not earned are darker
 
 ## And also
 
@@ -63,7 +68,7 @@ Get-FileHash .\Loadout-setup.exe
 ```
 
 ```text
-6216212e3196a360588df3f1838620de8318cf6456bd1b3193da7c11946565a9
+36cf9418c7e1466577de32451d46d8e91ec12bba6d5a6b5dd2bb93ab8e554bb9
 ```
 
 Something missing or wrong? In Loadout, open **Settings, Your data, Save a report**. Read the file first, then send it to whoever gave you Loadout.
