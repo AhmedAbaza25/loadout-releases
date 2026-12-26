@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe"><img src="img/download.svg" height="56" alt="Download for Windows"></a></p>
 
-<p align="center"><sub>Version 0.3.12 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
+<p align="center"><sub>Version 0.3.13 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
 
 <p align="center">
 <img src="img/lib.webp" width="49%" alt="Every launcher, one library: covers from all your launchers side by side">
@@ -15,17 +15,17 @@
 <img src="img/desk.webp" width="49%" alt="Your games on the desktop: a widget with a row of covers and the time of the open game">
 </p>
 
-## New in 0.3.12
+## New in 0.3.13
 
-- Can I run it? now stands beside the price on every store page, for games of Epic, Xbox and GOG too
-- Try another PC: pick parts or one of your screens, keep the PCs you compare with, and see what DLSS and ray tracing would do
-- A game that is too heavy says which change would make it run, or which part it needs
-- Battle.net games are read from the launcher's own list, and start through it
-- A Steam game shows as installed only when its files are really there
-- A refunded Steam game is no longer offered for install, once you are signed in to Steam
-- The first setup asks what you have: a folder of games, one game, or none
-- Your year in games opens with a smoother ring, has a new Burst pattern, and can carry your name
-- Finished games carry a check, games at 100% carry a cup, and stones you have not earned are darker
+- Sign in to Steam, Epic, GOG, Xbox, EA and Ubisoft in a window that opens here and closes when you are in. There is no code to copy any more
+- The first setup asks once if you want the rest of your games from your launchers, and opens with a new look
+- What to play today follows your mood, a genre and the time you have, from how players describe each game, and says why it picked it
+- Tell Loadout not to suggest a game again, from Home or from the game's page
+- The library stands on shelves: Playing now, Ready to play, Not installed, Legacy games and more. Close the ones you do not need
+- Games from 2005 and before are Legacy games. Change the year in Settings, or change one game on its page
+- Games you played before has its own place in Library, and says what adding them gives you
+- Series start as soon as your games are in, and show that they are being collected
+- Clearer icons, and many small fixes in Settings, Library and Home
 
 ## And also
 
@@ -68,7 +68,7 @@ Get-FileHash .\Loadout-setup.exe
 ```
 
 ```text
-36cf9418c7e1466577de32451d46d8e91ec12bba6d5a6b5dd2bb93ab8e554bb9
+c480f9186ba26061e40648c97277446a79bb724bcd1a975b133fdc74924362ca
 ```
 
 Something missing or wrong? In Loadout, open **Settings, Your data, Save a report**. Read the file first, then send it to whoever gave you Loadout.
