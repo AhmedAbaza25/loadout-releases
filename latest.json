@@ -1,17 +1,18 @@
 {
- "version": "0.3.2",
+ "version": "0.3.3",
  "date": "2026-12-26",
  "notes": [
-  "Fixed: a maximized window left the page small in its corner",
-  "Fixed: the widget was tiny and its names ran over each other",
-  "Fixed: opening a stone no longer freezes the app",
-  "A game's page has three parts: Overview, Tips and On this PC",
-  "Fewer pages in Settings: the top bar is in Display, and Stores and prices has its own page",
-  "Looking for games by their saves says what it is doing and about how long is left"
+  "Signing in to a store is faster and says what it is doing, game by game",
+  "A ring in the header shows everything Loadout is building, and how far it is",
+  "Search finds games that no store sells any more, with their picture, year and critics",
+  "Series are in the right order, and finishing one gives XP",
+  "A new sidebar in Library: ready-made groups and every collection behind one button",
+  "More places are searched for saves, and play time is read from the saves that keep it",
+  "Fixed: the widget preview, the Time played list on wide screens, and calmer motion for stones and the wishlist"
  ],
  "windows": {
   "url": "https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe",
-  "signature": "untrusted comment: Loadout\nRUQR8ujbxW1Pq8cbCuZFvLb9pebcrSmHR1PKYUb4uJY2rbPYoyvm7d0e5WzqjoRvnGpoFIfGltsURf2NvzFEIb0nS19RjA4uoQ0=\ntrusted comment: version:0.3.2\nC+1g+iRJUyXUxrQ+iEV9u8WWkWu3L4hY/J+lheR3vNSE/0FGUGOieQi8+yhFXAgcyNXu9FLjjubFxzaQQ8qHBw==\n",
-  "sum": "d2435ab1daf8dad678be28f29812a15e8661b71f86ea31b1dea7849288f1df05"
+  "signature": "untrusted comment: Loadout\nRUQR8ujbxW1Pq6g8Qm6DmgYd3YM54HDMXVeb+wzv18tJEXtS9stormquyw2U2/y3rtFYvIVllIb+29T2BR+ox2SPI/kIdQTV3gI=\ntrusted comment: version:0.3.3\n39b4mwvIO4UFY+79SizjabpDgPPswEsVfjqBBo40rXHeem0p2r8ZUhcvD5YMSjRBXaThnJtyP7qkQEeRsA3ZBQ==\n",
+  "sum": "67b40791e574cbe897a4cd821796440cb15eb9843b5be49ae0918546377983d4"
  }
 }
