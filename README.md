@@ -1,16 +1,18 @@
-# Loadout 0.3.5
+# Loadout 0.3.6
 
 All your PC games in one library.
 
 **[Download for Windows](https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe)**
 
-- Settings are in groups with a list on the side, and a search finds any option
-- First run: the launchers on your PC are already chosen, and the choices people look for later are asked once
-- A short tour shows every part of Loadout. Open it again from Settings, Updates and help
-- Widget: five ready looks, the game's art behind it, corners and spacing, today's suggestion, your hours of the day, achievements, and nine places to snap to
-- Widget: show your last games, this month's loadout, a collection or your own pick
-- Profile has three parts: your story, stones, and your taste
-- Save backups have a page of their own, with every game and its last copy
-- After an update, one line says so and leads to what is new
+- Xbox: sign in once, and your achievements and hours are read from your account
+- Games you played on Xbox or Game Pass and removed come back, with when and how long you played them
+- Keep playing on Home has arrows, and goes round slowly
+- Saves that belong to Steam, Xbox or another launcher are left alone, and a game that was added twice that way becomes one
+- Get unstuck: what players answered about your game, inside its Tips page, with the spoilers covered
+- How far players get, by achievements, and what most of them have that you do not
+- Play your year: a new year in games in the logo's own style, with questions to answer and a card you make yourself
+- The widget's page keeps a small preview in view while you change it, with four parts, other wallpapers to try, and your own looks to save
+- Appearance shows the whole app in small while you change it
+- Guides open in a window of Loadout
 
-SHA-256 of `Loadout-setup.exe`: `b1f49cd63c8172ac4369bbfae1cdfaf186bedcfcad3f45b42435ed014d5cfdce`
+SHA-256 of `Loadout-setup.exe`: `be25ec24b24600c852a9f6a2c4bb1f3b4a7c3d52d0fba7e7287a054915663fb6`

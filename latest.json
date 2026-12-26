@@ -1,19 +1,21 @@
 {
- "version": "0.3.5",
+ "version": "0.3.6",
  "date": "2026-12-26",
  "notes": [
-  "Settings are in groups with a list on the side, and a search finds any option",
-  "First run: the launchers on your PC are already chosen, and the choices people look for later are asked once",
-  "A short tour shows every part of Loadout. Open it again from Settings, Updates and help",
-  "Widget: five ready looks, the game's art behind it, corners and spacing, today's suggestion, your hours of the day, achievements, and nine places to snap to",
-  "Widget: show your last games, this month's loadout, a collection or your own pick",
-  "Profile has three parts: your story, stones, and your taste",
-  "Save backups have a page of their own, with every game and its last copy",
-  "After an update, one line says so and leads to what is new"
+  "Xbox: sign in once, and your achievements and hours are read from your account",
+  "Games you played on Xbox or Game Pass and removed come back, with when and how long you played them",
+  "Keep playing on Home has arrows, and goes round slowly",
+  "Saves that belong to Steam, Xbox or another launcher are left alone, and a game that was added twice that way becomes one",
+  "Get unstuck: what players answered about your game, inside its Tips page, with the spoilers covered",
+  "How far players get, by achievements, and what most of them have that you do not",
+  "Play your year: a new year in games in the logo's own style, with questions to answer and a card you make yourself",
+  "The widget's page keeps a small preview in view while you change it, with four parts, other wallpapers to try, and your own looks to save",
+  "Appearance shows the whole app in small while you change it",
+  "Guides open in a window of Loadout"
  ],
  "windows": {
   "url": "https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe",
-  "signature": "untrusted comment: Loadout\nRUQR8ujbxW1Pq6mDaFAVApklJoF9lEUDgYfPFu3vqWexpLfb+QMRgdWWvgVDwW8DG5aqa4GTsLbCpXHqLXDa7sgXpWcaKoPqqgw=\ntrusted comment: version:0.3.5\nQBDWedSuQ4nhg7dGRwbhiOzsz2OYUqBSLYiZ+ePP+1jEBtOJg8tEoKv2F++85ISJUXxorndcO81f6yxF3En7DA==\n",
-  "sum": "b1f49cd63c8172ac4369bbfae1cdfaf186bedcfcad3f45b42435ed014d5cfdce"
+  "signature": "untrusted comment: Loadout\nRUQR8ujbxW1Pq7iJgusuZuWyMzUzvByZY+6taRBzsRh3zonK91RgyIjUqqWgTeTzS6K4Es9r7r1YjrNfiXsiIaE9B/8dv5mgqAM=\ntrusted comment: version:0.3.6\nTmoG59FqEcqkQkc5XmyFtUcoJ2tC9QUimSS181wuln7C2nF2/mzTJ+eW/HHcFK54Gye/pBsOI1a6i5i1C2/mAA==\n",
+  "sum": "be25ec24b24600c852a9f6a2c4bb1f3b4a7c3d52d0fba7e7287a054915663fb6"
  }
 }
