@@ -1,0 +1,22 @@
+{
+ "version": "0.3.0",
+ "date": "2026-12-26",
+ "notes": [
+  "Loadout updates itself, and the installer closes when it is done",
+  "A window without the Windows bar: search, tabs and the window buttons share one header",
+  "A widget for your desktop: last played or picked games, in the size and look you choose",
+  "Your year in games, with a picture to share",
+  "Copies of your saves, made when a game closes, with a button to bring one back",
+  "Ubisoft games show up even when they are not installed",
+  "Series, with the parts you are missing",
+  "Epic, GOG and Xbox in Discover, and games worth buying on Home",
+  "Tips and guides on every game",
+  "Games found by their saves, and pictures for games you played before",
+  "Metal rank badges, new rocks and new characters"
+ ],
+ "windows": {
+  "url": "https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe",
+  "signature": "untrusted comment: Loadout\nRUQR8ujbxW1Pq65wbtnZ4FlAVB9fb4TTHBT1JmRCMBzJXkUBiZ6EskRF08gwT9VYr8L42nNOkeCAvBMntG+u3pgQtBkJ/MwINwc=\ntrusted comment: version:0.3.0\n8aNtwfr+YCZZt+KAXxXQUM1a4DFNaENcGzbVrakbMaULMoDreMQ9Gbz1qLS4KA/Yi0mPYz2yS//2RxRKmxcfBw==\n",
+  "sum": "02411e897d063a7ee7371a10596a086828c8f895df376ccfbbc1576d09378c69"
+ }
+}
