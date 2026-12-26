@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe"><img src="img/download.svg" height="56" alt="Download for Windows"></a></p>
 
-<p align="center"><sub>Version 0.3.9 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
+<p align="center"><sub>Version 0.3.10 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
 
 <p align="center">
 <img src="img/lib.webp" width="49%" alt="Every launcher, one library: covers from all your launchers side by side">
@@ -15,12 +15,12 @@
 <img src="img/desk.webp" width="49%" alt="Your games on the desktop: a widget with a row of covers and the time of the open game">
 </p>
 
-## New in 0.3.9
+## New in 0.3.10
 
-- A game in a folder with a general name, like Games, no longer gets another game's name
-- Your library is saved more safely, and a damaged file never replaces the good copy
-- An update waits until your game is closed, also when you close Loadout
-- Start over signs you out of every store
+- The Xbox sign-in closes by itself once you are in, and says why when it cannot
+- The widget on your desktop holds up to 20 games, and says so when a collection is empty
+- Fill an empty collection from its own page or from the widget's settings
+- The end of your year in games has clear buttons to save, copy and close
 
 ## And also
 
@@ -63,7 +63,7 @@ Get-FileHash .\Loadout-setup.exe
 ```
 
 ```text
-bdce07c0882d9d1d6b99d33900ea25f468f13080addd5a5349912adc77b18807
+f18854c0bad12d47795b428bd20252fcff22b74219db0fb56ed241502a828749
 ```
 
 Something missing or wrong? In Loadout, open **Settings, Your data, Save a report**. Read the file first, then send it to whoever gave you Loadout.
