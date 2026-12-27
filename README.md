@@ -2,14 +2,13 @@
 
 <p align="center"><a href="https://github.com/AhmedAbaza25/loadout-releases/releases/latest/download/Loadout-setup.exe"><img src="img/download.svg" height="56" alt="Download for Windows"></a></p>
 
-<p align="center"><b><a href="https://loadout-game.vercel.app">See the website</a></b> · <a href="https://github.com/AhmedAbaza25/loadout">Source code</a> · <a href="https://github.com/AhmedAbaza25/loadout/issues">Report a problem</a><br><sub>Version 0.3.16 · Free beta · Windows 10 or 11 · 9 MB</sub></p>
+<p align="center"><b><a href="https://loadout-game.vercel.app">See the website</a></b> · <a href="https://github.com/AhmedAbaza25/loadout">Source code</a> · <a href="https://github.com/AhmedAbaza25/loadout/issues">Report a problem</a><br><sub>Version 0.3.17 · Free beta · Windows 10 or 11 · 9 MB</sub></p>
 
-## New in 0.3.16
+## New in 0.3.17
 
-- Games you played before: the best known games of every year now come with the app, so a year opens at once
-- A cover that is still loading shines, so nothing looks empty
-- Launchers are easier to read, and the Coming from Playnite window says the one thing to do on this PC
-- Pages take less work to draw, so a large library starts smoother. The top card of Discover keeps its round corners
+- Series are there the moment the app opens, and only games it has not seen are looked up
+- Discord no longer shows Loadout as a different game
+- More characters for your profile picture: CJ, Kratos, Lara Croft, Leon, Master Chief, Ezio, Spider-Man, Batman and others
 
 ## Install
 
@@ -23,7 +22,7 @@ After that Loadout updates itself. You can turn that off in Settings, Updates.
 The installer is not signed yet, so Windows may say that it does not know the publisher. Before you open the file, compare its SHA-256 with this one:
 
 ```text
-4b8ef4239e2b4975511119cef0c0ea50f6e61f07f805b3e9d19b2270bb856f03
+be7f1f8b7a6bcef8cac416f25b067ed7e48e2086e85bd259f2c31cf96a0a6304
 ```
 
 In PowerShell, in the folder of the file: `Get-FileHash .\Loadout-setup.exe`
@@ -43,4 +42,4 @@ Your library stays on your PC. There is no Loadout account, no server of ours an
 <img src="img/desk.webp" width="49%" alt="Your games on the desktop: a widget with a row of covers and the time of the open game">
 </p>
 
-<sub>Game covers and store names belong to their owners, who did not make or approve Loadout.</sub>
+<sub>Game covers, store names and the characters in profile pictures belong to their owners, who did not make or approve Loadout.</sub>
