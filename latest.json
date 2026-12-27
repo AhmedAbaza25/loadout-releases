@@ -8,7 +8,7 @@
   "Pages take less work to draw, so a large library starts smoother. The top card of Discover keeps its round corners"
  ],
  "windows": {
-  "url": "https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe",
+  "url": "https://github.com/AhmedAbaza25/loadout-releases/releases/download/v0.3.16/Loadout-update.exe",
   "signature": "untrusted comment: Loadout\nRUSg7OO4jARVwaGfaDDRJrmljYyPqr92Ovo8AvseF7Nq58PxiDQ96qhtz0K52ydsHkYd3eFMSi6+4sII6XxYPljn/9unTFkn7Q8=\ntrusted comment: version:0.3.16\nlrvtQMitUtuWyFrN4tdXcqPoA4WYM6hArKO27zCj75wGgpqB7OENuOdnZqwFp8KAX2JEqo0NabIHcQXkgDlhDg==\n",
   "sum": "4b8ef4239e2b4975511119cef0c0ea50f6e61f07f805b3e9d19b2270bb856f03"
  }
