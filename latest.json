@@ -1,15 +1,15 @@
 {
- "version": "0.3.15",
+ "version": "0.3.16",
  "date": "2026-12-27",
  "notes": [
-  "Discover and Game Pass show what was read last as soon as you open them, and bring what is new behind it. The first time, they say how far the reading is",
-  "Discover has an itch.io tab: what is new and popular there and what is on sale, for Windows and Linux",
-  "A free game of Epic Games shows under Free games as soon as it starts, and Best deals no longer keeps one that ended",
-  "Profile: a game is on the cover of one year only. Coming from Playnite says what to do, step by step. Launchers are cards, and Keep playing moves faster"
+  "Games you played before: the best known games of every year now come with the app, so a year opens at once",
+  "A cover that is still loading shines, so nothing looks empty",
+  "Launchers are easier to read, and the Coming from Playnite window says the one thing to do on this PC",
+  "Pages take less work to draw, so a large library starts smoother. The top card of Discover keeps its round corners"
  ],
  "windows": {
   "url": "https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe",
-  "signature": "untrusted comment: Loadout\nRUSg7OO4jARVwcNhxDhSKdXqaMjhD9TXBs8NFLWgLvu1CL0R9GTC7VKOVdxv/ZNeBeu0103MLeSCGeDxIrZZQWoTqdxFkFrLEg4=\ntrusted comment: version:0.3.15\nevVowqBLuQLWPg9y8pCFqRCo93FeqCbod+6va/bnDTiGcaQYAcOuYe1nFfMVtvAiNl+0RRHdbxJG5Sd+1WmcCw==\n",
-  "sum": "a334353bc4bf1397f10eca35ae5cabf1a33f54e83f74d922cbba631ad0498af4"
+  "signature": "untrusted comment: Loadout\nRUSg7OO4jARVwaGfaDDRJrmljYyPqr92Ovo8AvseF7Nq58PxiDQ96qhtz0K52ydsHkYd3eFMSi6+4sII6XxYPljn/9unTFkn7Q8=\ntrusted comment: version:0.3.16\nlrvtQMitUtuWyFrN4tdXcqPoA4WYM6hArKO27zCj75wGgpqB7OENuOdnZqwFp8KAX2JEqo0NabIHcQXkgDlhDg==\n",
+  "sum": "4b8ef4239e2b4975511119cef0c0ea50f6e61f07f805b3e9d19b2270bb856f03"
  }
 }

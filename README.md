@@ -2,14 +2,14 @@
 
 <p align="center"><a href="https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe"><img src="img/download.svg" height="56" alt="Download for Windows"></a></p>
 
-<p align="center"><b><a href="https://loadout-landing-ashen.vercel.app">See the website</a></b> · <a href="https://github.com/AhmedAbaza25/loadout">Source code</a> · <a href="https://github.com/AhmedAbaza25/loadout/issues">Report a problem</a><br><sub>Version 0.3.15 · Free beta · Windows 10 or 11 · 9 MB</sub></p>
+<p align="center"><b><a href="https://loadout-landing-ashen.vercel.app">See the website</a></b> · <a href="https://github.com/AhmedAbaza25/loadout">Source code</a> · <a href="https://github.com/AhmedAbaza25/loadout/issues">Report a problem</a><br><sub>Version 0.3.16 · Free beta · Windows 10 or 11 · 9 MB</sub></p>
 
-## New in 0.3.15
+## New in 0.3.16
 
-- Discover and Game Pass show what was read last as soon as you open them, and bring what is new behind it. The first time, they say how far the reading is
-- Discover has an itch.io tab: what is new and popular there and what is on sale, for Windows and Linux
-- A free game of Epic Games shows under Free games as soon as it starts, and Best deals no longer keeps one that ended
-- Profile: a game is on the cover of one year only. Coming from Playnite says what to do, step by step. Launchers are cards, and Keep playing moves faster
+- Games you played before: the best known games of every year now come with the app, so a year opens at once
+- A cover that is still loading shines, so nothing looks empty
+- Launchers are easier to read, and the Coming from Playnite window says the one thing to do on this PC
+- Pages take less work to draw, so a large library starts smoother. The top card of Discover keeps its round corners
 
 ## Install
 
@@ -23,7 +23,7 @@ After that Loadout updates itself. You can turn that off in Settings, Updates.
 The installer is not signed yet, so Windows may say that it does not know the publisher. Before you open the file, compare its SHA-256 with this one:
 
 ```text
-a334353bc4bf1397f10eca35ae5cabf1a33f54e83f74d922cbba631ad0498af4
+4b8ef4239e2b4975511119cef0c0ea50f6e61f07f805b3e9d19b2270bb856f03
 ```
 
 In PowerShell, in the folder of the file: `Get-FileHash .\Loadout-setup.exe`
