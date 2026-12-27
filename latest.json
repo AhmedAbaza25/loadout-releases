@@ -1,14 +1,15 @@
 {
- "version": "0.3.14",
- "date": "2026-12-26",
+ "version": "0.3.15",
+ "date": "2026-12-27",
  "notes": [
-  "Coming from Playnite? Add games brings your hours, sessions, achievements, ratings, notes and collections. You see what would come in first, and nothing you wrote in Loadout changes",
-  "Your year in games ends in one card with everything on it: your hours, the games you played most, what you finished and your months. The separate cards are still there",
-  "What to play today is calmer: moods are icons in one row, and the time you have is a menu"
+  "Discover and Game Pass show what was read last as soon as you open them, and bring what is new behind it. The first time, they say how far the reading is",
+  "Discover has an itch.io tab: what is new and popular there and what is on sale, for Windows and Linux",
+  "A free game of Epic Games shows under Free games as soon as it starts, and Best deals no longer keeps one that ended",
+  "Profile: a game is on the cover of one year only. Coming from Playnite says what to do, step by step. Launchers are cards, and Keep playing moves faster"
  ],
  "windows": {
   "url": "https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe",
-  "signature": "untrusted comment: Loadout\nRUSg7OO4jARVwVE0aLm+MTcLa2SUbNRP5BrngLOJ6re+I0qDsUDYuu4l3EvtZr0mjF7nEpmJn04zbbSZfSlkPrMLxpWjXAywEA4=\ntrusted comment: version:0.3.14\nI3ILpOZo3Os3Q5gV8huUh1ui2J23pY56JxZw9ceRf503ewHoFuEk5zvCapdRKydh+TqHRbYOtJhlOdt9Pfb7DQ==\n",
-  "sum": "79b28606184d8b4f9e481f2c36a5aad2ecb14d5a423cd10e3d538e29e98046c8"
+  "signature": "untrusted comment: Loadout\nRUSg7OO4jARVwcNhxDhSKdXqaMjhD9TXBs8NFLWgLvu1CL0R9GTC7VKOVdxv/ZNeBeu0103MLeSCGeDxIrZZQWoTqdxFkFrLEg4=\ntrusted comment: version:0.3.15\nevVowqBLuQLWPg9y8pCFqRCo93FeqCbod+6va/bnDTiGcaQYAcOuYe1nFfMVtvAiNl+0RRHdbxJG5Sd+1WmcCw==\n",
+  "sum": "a334353bc4bf1397f10eca35ae5cabf1a33f54e83f74d922cbba631ad0498af4"
  }
 }

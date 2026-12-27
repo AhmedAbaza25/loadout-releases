@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/AhmedAbaza25/loadout-releases/raw/main/Loadout-setup.exe"><img src="img/download.svg" height="56" alt="Download for Windows"></a></p>
 
-<p align="center"><sub>Version 0.3.14 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
+<p align="center"><sub>Version 0.3.15 · Free beta · Windows 10 or 11, 64-bit · 9 MB</sub></p>
 
 <p align="center">
 <img src="img/lib.webp" width="49%" alt="Every launcher, one library: covers from all your launchers side by side">
@@ -15,11 +15,12 @@
 <img src="img/desk.webp" width="49%" alt="Your games on the desktop: a widget with a row of covers and the time of the open game">
 </p>
 
-## New in 0.3.14
+## New in 0.3.15
 
-- Coming from Playnite? Add games brings your hours, sessions, achievements, ratings, notes and collections. You see what would come in first, and nothing you wrote in Loadout changes
-- Your year in games ends in one card with everything on it: your hours, the games you played most, what you finished and your months. The separate cards are still there
-- What to play today is calmer: moods are icons in one row, and the time you have is a menu
+- Discover and Game Pass show what was read last as soon as you open them, and bring what is new behind it. The first time, they say how far the reading is
+- Discover has an itch.io tab: what is new and popular there and what is on sale, for Windows and Linux
+- A free game of Epic Games shows under Free games as soon as it starts, and Best deals no longer keeps one that ended
+- Profile: a game is on the cover of one year only. Coming from Playnite says what to do, step by step. Launchers are cards, and Keep playing moves faster
 
 ## And also
 
@@ -62,7 +63,7 @@ Get-FileHash .\Loadout-setup.exe
 ```
 
 ```text
-79b28606184d8b4f9e481f2c36a5aad2ecb14d5a423cd10e3d538e29e98046c8
+a334353bc4bf1397f10eca35ae5cabf1a33f54e83f74d922cbba631ad0498af4
 ```
 
 Something missing or wrong? In Loadout, open **Settings, Your data, Save a report**. Read the file first, then send it to whoever gave you Loadout.
