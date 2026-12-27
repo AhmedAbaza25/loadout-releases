@@ -30,7 +30,7 @@ In PowerShell, in the folder of the file: `Get-FileHash .\Loadout-setup.exe`
 
 ## Your data
 
-Your library stays on your PC. There is no Loadout account, no server of ours and no analytics, and Loadout never sees your store passwords. [The code is open](https://github.com/AhmedAbaza25/loadout), so you can check.
+Your library stays on your PC. There is no Loadout account, no server of ours and no analytics in the app, and Loadout never sees your store passwords. [The code is open](https://github.com/AhmedAbaza25/loadout), so you can check.
 
 ## What is in it
 
