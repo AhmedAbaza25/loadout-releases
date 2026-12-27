@@ -1,8 +1,10 @@
 <p align="center"><a href="https://loadout-game.vercel.app"><img src="img/hero.webp" width="100%" alt="Loadout. All your PC games in one library"></a></p>
 
-<p align="center"><a href="https://github.com/AhmedAbaza25/loadout-releases/releases/latest/download/Loadout-setup.exe"><img src="img/download.svg" height="56" alt="Download for Windows"></a></p>
+<p align="center"><a href="https://github.com/AhmedAbaza25/loadout/releases/latest/download/Loadout-setup.exe"><img src="img/download.svg" height="56" alt="Download for Windows"></a></p>
 
-<p align="center"><b><a href="https://loadout-game.vercel.app">See the website</a></b> · <a href="https://github.com/AhmedAbaza25/loadout">Source code</a> · <a href="https://github.com/AhmedAbaza25/loadout/issues">Report a problem</a><br><sub>Version 0.3.17 · Free beta · Windows 10 or 11 · 9 MB</sub></p>
+<p align="center"><b><a href="https://loadout-game.vercel.app">See the website</a></b> · <a href="https://github.com/AhmedAbaza25/loadout">Source code</a> · <a href="https://github.com/AhmedAbaza25/loadout/issues">Report a problem</a><br><sub>Version 0.3.17 · Free beta · Windows 10 or 11 · 10 MB</sub></p>
+
+The code and every new version now live in **[the Loadout repository](https://github.com/AhmedAbaza25/loadout)**. This one stays for the updates that an installed Loadout fetches.
 
 ## New in 0.3.17
 
