@@ -28,6 +28,10 @@ a334353bc4bf1397f10eca35ae5cabf1a33f54e83f74d922cbba631ad0498af4
 
 In PowerShell, in the folder of the file: `Get-FileHash .\Loadout-setup.exe`
 
+## Code signing policy
+
+We plan to sign the installer through the [SignPath Foundation](https://signpath.org), which signs open source projects for free. [The policy](https://github.com/AhmedAbaza25/loadout/blob/main/docs/code-signing.md) says who approves a version and how it is built, and [the privacy page](https://github.com/AhmedAbaza25/loadout/blob/main/docs/privacy.md) says what Loadout sends and where.
+
 ## Your data
 
 Your library stays on your PC. There is no Loadout account, no server of ours and no analytics, and Loadout never sees your store passwords. [The code is open](https://github.com/AhmedAbaza25/loadout), so you can check.
