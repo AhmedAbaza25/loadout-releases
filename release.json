@@ -1,12 +1,11 @@
 {
- "version": "0.3.16",
+ "version": "0.3.17",
  "notes": [
-  "Games you played before: the best known games of every year now come with the app, so a year opens at once",
-  "A cover that is still loading shines, so nothing looks empty",
-  "Launchers are easier to read, and the Coming from Playnite window says the one thing to do on this PC",
-  "Pages take less work to draw, so a large library starts smoother. The top card of Discover keeps its round corners"
+  "Series are there the moment the app opens, and only games it has not seen are looked up",
+  "Discord no longer shows Loadout as a different game",
+  "More characters for your profile picture: CJ, Kratos, Lara Croft, Leon, Master Chief, Ezio, Spider-Man, Batman and others"
  ],
  "files": {
-  "Loadout-setup.exe": "4b8ef4239e2b4975511119cef0c0ea50f6e61f07f805b3e9d19b2270bb856f03"
+  "Loadout-setup.exe": "be7f1f8b7a6bcef8cac416f25b067ed7e48e2086e85bd259f2c31cf96a0a6304"
  }
 }
