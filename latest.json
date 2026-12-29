@@ -1,14 +1,25 @@
 {
- "version": "0.3.17",
- "date": "2026-12-27",
+ "version": "0.3.18",
+ "date": "2026-12-29",
  "notes": [
-  "Series are there the moment the app opens, and only games it has not seen are looked up",
-  "Discord no longer shows Loadout as a different game",
-  "More characters for your profile picture: CJ, Kratos, Lara Croft, Leon, Master Chief, Ezio, Spider-Man, Batman and others"
+  "Loadout is now called Requeue: a new name and logo, and everything of yours as it was",
+  "Finished: every game you completed on one shelf, with a picture and a line from you",
+  "How long a game is, and whether there is time left before it leaves Game Pass",
+  "A word before you buy a game you already have, and a card for each drive",
+  "TV mode: your games over the whole screen, with a controller",
+  "Buy now or wait: every price is held against the lowest it has ever been",
+  "An hour for a game you never opened, and a welcome when you come back to one",
+  "One library on two PCs, through a folder you own",
+  "Requeue with a controller, in the normal window",
+  "Store health in Settings says what was read and what needs you",
+  "Free games from Steam, GOG, Epic, itch.io and more, each with the day it ends",
+  "Move your whole library to a new PC in one file",
+  "A slim bar in your colour when an update is here, and a short show of what is new after it",
+  "Player cards: your year ends in a card of its own, and it stays on your profile"
  ],
  "windows": {
-  "url": "https://github.com/AhmedAbaza25/loadout-releases/releases/download/v0.3.17/Loadout-update.exe",
-  "signature": "untrusted comment: Loadout\nRUSg7OO4jARVwVEYzuknesAPghkau4PuwsNRLYaxOsM8FZtTmh6tSCwZLs9c3K27Op24n3/0siYP86KF0IVyfk9iWjt6ANgRUwY=\ntrusted comment: version:0.3.17\nHDLPuS6bkOBjzZgSAWI8LKeEhw65LW3TqnW1Rt1i2euA7hYEIGzfi3H7E/tbQyUwSmx8QPmftwie2iksMULeCQ==\n",
-  "sum": "be7f1f8b7a6bcef8cac416f25b067ed7e48e2086e85bd259f2c31cf96a0a6304"
+  "url": "https://github.com/AhmedAbaza25/loadout-releases/releases/download/v0.3.18/Requeue-update.exe",
+  "signature": "untrusted comment: Requeue\nRUSg7OO4jARVwVLMzadcmM14f5VIPcLdDuUFKolTvY6bPTPfbCjI7ECeUUiFDzwbABQs6BVxDCOJQupY8pMQoK0z4Dw8vqCzXAI=\ntrusted comment: version:0.3.18\n8Su81lBDt6z/0sFieBLqTzUJB6Jc+wCUUWem5FeiOI/F93EfJtKJ0Yo95E/xCj+u49xPC/69Phiw5OVoatv0Dg==\n",
+  "sum": "2df249f049e3ac9dd7539ed7e0dff1863e51305917019a3c17caa30590e6b77d"
  }
 }
