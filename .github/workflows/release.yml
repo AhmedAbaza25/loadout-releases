@@ -1,7 +1,9 @@
 # Makes the GitHub release of a version, which is what counts its downloads.
 # `release.mjs lay` puts this file in loadout-releases, and `release.mjs publish` pushes release.json to start it.
-# Loadout-setup.exe is what the website and the download page give. Loadout-update.exe is the same file,
-# fetched by the app's own updates, so the two are counted apart.
+# Requeue-setup.exe is what the website and the download page give. Requeue-update.exe is the same file,
+# fetched by the app's own updates, so the two are counted apart. Loadout-setup.exe is the same file again,
+# under the name the app had until 0.3.17, because links that were shared then ask for it.
+# A version laid with --feed has only the update file and is not marked as the latest, so new downloads stay on the version before.
 name: Release
 on:
   push:
@@ -23,11 +25,13 @@ jobs:
           version=$(jq -r .version release.json)
           if gh release view "v$version" >/dev/null 2>&1; then echo "v$version is already there"; exit 0; fi
           jq -r '.files | to_entries[] | "\(.value)  \(.key)"' release.json | sha256sum -c -
+          feed=$(jq -r '.feed // false' release.json)
           files=()
           for name in $(jq -r '.files | keys[]' release.json); do
-            update=$(echo "$name" | sed -E 's/^Loadout(-setup)?\./Loadout-update./')
+            update=$(echo "$name" | sed -E 's/^Requeue(-setup)?\./Requeue-update./')
             cp "$name" "$update"
-            files+=("$name" "$update")
+            if [ "$feed" = true ]; then files+=("$update"); else files+=("$name" "$update"); fi
           done
+          if [ "$feed" != true ] && [ -f Requeue-setup.exe ]; then cp Requeue-setup.exe Loadout-setup.exe; files+=(Loadout-setup.exe); fi
           jq -r '.notes[] | "- " + .' release.json > "$RUNNER_TEMP/notes.md"
-          gh release create "v$version" "${files[@]}" --title "Loadout $version" --notes-file "$RUNNER_TEMP/notes.md" --target "$GITHUB_SHA" --latest
+          gh release create "v$version" "${files[@]}" --title "Requeue $version" --notes-file "$RUNNER_TEMP/notes.md" --target "$GITHUB_SHA" --latest="$([ "$feed" = true ] && echo false || echo true)"
